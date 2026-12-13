@@ -1,0 +1,13 @@
+[
+  {
+    "tag_name": "已更名为 ZoneDeck",
+    "published_at": "2026-12-13T00:00:00Z",
+    "body": "Boss-Key 已更名为 ZoneDeck，后续版本都以新名称发布。\n\n点击下方按钮打开下载页，选择文件名以 Setup.exe 结尾的安装包。\n\n官网：https://zonedeck.ivan-hanloth.cn",
+    "assets": [
+      {
+        "name": "前往下载 ZoneDeck",
+        "browser_download_url": "https://github.com/IvanHanloth/ZoneDeck/releases/latest"
+      }
+    ]
+  }
+]
